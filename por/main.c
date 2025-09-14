@@ -3,6 +3,6 @@
 
 int main()
 {
-    printf("hola cuero!\n");
+    printf(" vendo papa y pollo!\n");
     return 0;
 }
